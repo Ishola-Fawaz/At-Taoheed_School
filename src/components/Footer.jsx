@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import logoImg from '../assets/logo.jpg';
 
 export default function Footer() {
   return (
@@ -9,8 +10,8 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="space-y-6">
             <div className="flex items-center space-x-3">
-               <img className="h-12 w-auto rounded-full border-2 border-accent-500" src="/src/assets/logo.jpg" alt="Logo" />
-               <span className="text-xl font-bold font-serif text-white">At-Taoheed</span>
+              <img className="h-12 w-auto rounded-full border-2 border-accent-500" src={logoImg} alt="Logo" />
+              <span className="text-xl font-bold font-serif text-white">At-Taoheed</span>
             </div>
             <p className="text-primary-200 text-sm leading-relaxed">
               Committed to nurturing future leaders through a blend of academic excellence and moral uprightness.

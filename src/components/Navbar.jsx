@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import logoImg from '../assets/logo.jpg';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -39,7 +40,7 @@ export default function Navbar() {
             <div className="flex-shrink-0 flex items-center space-x-3 cursor-pointer" onClick={() => window.scrollTo(0,0)}>
               <img 
                 className="h-14 w-auto object-contain" 
-                src="/src/assets/logo.jpg" 
+                src={logoImg} 
                 alt="At-Taoheed School Logo" 
               />
               <div className="flex flex-col">

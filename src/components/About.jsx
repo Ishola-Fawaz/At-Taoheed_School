@@ -1,4 +1,6 @@
 import { Link } from 'react-router-dom';
+import classroomImg from '../assets/classroom.jpg';
+import albumImg from '../assets/album.jpg';
 
 export default function About() {
   return (
@@ -50,12 +52,12 @@ export default function About() {
                 
                 <div className="grid grid-cols-2 gap-4">
                     <img 
-                        src="/src/assets/classroom.jpg" 
+src={classroomImg} 
                         alt="Students learning" 
                         className="w-full h-64 object-cover rounded-lg shadow-lg transform translate-y-8"
                     />
                     <img 
-                        src="/src/assets/album.jpg" 
+src={albumImg} 
                         alt="School activities" 
                         className="w-full h-64 object-cover rounded-lg shadow-lg z-10"
                     />

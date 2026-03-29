@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import entranceImg from '../assets/entrance.jpg';
 
 export default function Hero() {
   return (
@@ -6,7 +7,7 @@ export default function Hero() {
        {/* Background Image with Overlay */}
        <div className="absolute inset-0 z-0">
           <img 
-            src="/src/assets/entrance.jpg" 
+            src={entranceImg} 
             alt="School Entrance" 
             className="w-full h-full object-cover"
           />
